@@ -1,0 +1,15 @@
+Responsibilities:
+- Collecting, cleaning, and preprocessing datasets.
+- Building machine learning models for classification, regression, and clustering.
+- Performing statistical analysis and hypothesis testing.
+- Creating visualizations and dashboards using Python or BI tools.
+- Deploying models into production environments.
+- Communicating insights with stakeholders.
+
+Required Skills:
+- Python, NumPy, Pandas, Scikit-learn
+- SQL and data querying
+- Data visualization (Matplotlib, Seaborn, Power BI, Tableau)
+- Machine learning algorithms
+- Statistical analysis and probability
+- Feature engineering and model evaluation

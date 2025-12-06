@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+streamlit
+pdfplumber
+python-docx
+pytesseract
+spacy
+sentence-transformers
+scikit-learn
+pandas
+numpy
+regex
+fuzzywuzzy
+python-multipart
+python-magic
+joblib
